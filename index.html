@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelime Oyunu: Çiçekler ve Hayvanlar Alemi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="menu" id="main-menu">
+      <h1>Kelime Oyunu</h1>
+      <p class="subtitle">Çiçekler ve Hayvanlar Alemi</p>
+      <div class="select-group">
+        <label for="category">Kategori:</label>
+        <select id="category">
+          <option value="flowers">Çiçekler</option>
+          <option value="animals">Hayvanlar</option>
+        </select>
+      </div>
+      <div class="select-group">
+        <label for="difficulty">Zorluk:</label>
+        <select id="difficulty">
+          <option value="easy">Kolay</option>
+          <option value="medium">Orta</option>
+          <option value="hard">Zor</option>
+        </select>
+      </div>
+      <button id="start-btn" class="btn">Başla</button>
+      <button id="timed-btn" class="btn">Zamanlı Mod (60sn)</button>
+    </div>
+    <div id="game" class="hidden">
+      <div class="top-bar">
+        <button id="menu-btn" class="btn small">Ana Menü</button>
+        <span id="score">Puan: 0</span>
+        <span id="lives">Can: 9</span>
+        <span id="timer" class="hidden">Süre: 60</span>
+      </div>
+      <div id="word-area">
+        <div id="shuffled-letters" class="letters"></div>
+        <input type="text" id="guess-input" maxlength="20" autocomplete="off" placeholder="Tahmininizi yazın...">
+        <button id="submit-btn" class="btn">Tahmin Et</button>
+      </div>
+      <div id="info-card" class="hidden"></div>
+      <button id="restart-btn" class="btn">Yeniden Başla</button>
+    </div>
+    <div id="game-over" class="hidden">
+      <h2>Oyun Bitti!</h2>
+      <p id="final-word"></p>
+      <p id="final-info"></p>
+      <span id="final-score"></span>
+      <button id="menu-btn2" class="btn">Ana Menü</button>
+      <button id="restart-btn2" class="btn">Yeniden Başla</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  <script src="confetti.js"></script>
+</body>
+</html>
